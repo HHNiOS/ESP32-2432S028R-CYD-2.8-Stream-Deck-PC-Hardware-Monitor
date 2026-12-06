@@ -1,0 +1,1 @@
+# ESP32-2432S028R-CYD-2.8-Stream-Deck-PC-Hardware-Monitor
